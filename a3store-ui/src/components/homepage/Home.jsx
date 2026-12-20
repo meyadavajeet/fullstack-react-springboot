@@ -13,6 +13,7 @@ export default function Home() {
   const fetchProducts = async () => {
     try {
       const response = await apiClient.get("/products");
+      console.log("response", response.data);
       setProducts(response.data);
     } catch (error) {
       setError(
@@ -45,7 +46,7 @@ export default function Home() {
   }
 
   return (
-    <div className="home-container">
+    <div className="max-w-6xl mx-auto px-6 py-">
       <PageHeading title="Explore Aj Stickers!">
         Add a touch of creativity to your space with our wide range of fun and
         unique stickers. Perfect for any occasion!

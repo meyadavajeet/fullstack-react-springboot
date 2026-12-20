@@ -1,22 +1,24 @@
-import { faHeart } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import "./footer.css";
+import { faHeart } from "@fortawesome/free-solid-svg-icons";
 
-function Footer() {
+export default function Footer() {
   return (
-    <footer className="footer">
+    <footer className="flex justify-center items-center py-4 font-primary text-gray-700">
       Buit with
       <FontAwesomeIcon
         icon={faHeart}
-        className="footer-icon"
+        className="text-red-600 mx-1 animate-pulse"
         aria-hidden="true"
       />
       by
-      <a target="_blank" rel="noreferrer">
-        A3Coder
+      <a
+        href="https://eazybytes.com/"
+        target="_blank"
+        rel="noreferrer"
+        className="text-primary font-semibold px-1 transition-colors duration-300 hover:text-dark"
+      >
+        A3Coders
       </a>
     </footer>
   );
 }
-
-export default Footer;
