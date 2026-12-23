@@ -18,7 +18,7 @@ function ProductListings({ products }) {
         product.description.toLowerCase().includes(searchText.toLowerCase()),
     );
 
-    return filteredProducts.sort((a, b) => {
+    return filteredProducts.slice().sort((a, b) => {
       switch (selectedSort) {
         case "Price Low to High":
           return parseFloat(a.price) - parseFloat(b.price);
@@ -56,10 +56,6 @@ function ProductListings({ products }) {
         />
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-y-8 gap-x-6 py-12">
-        {console.log(
-          "filteredAndSortedProducts",
-          filteredAndSortedProducts.length,
-        )}
         {filteredAndSortedProducts.length > 0 ? (
           filteredAndSortedProducts.map((product) => (
             <ProductCard key={product.productId} product={product} />
