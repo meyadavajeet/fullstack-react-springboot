@@ -12,7 +12,7 @@ export default function Footer() {
       />
       by
       <a
-        href="https://eazybytes.com/"
+        href="https://www.youtube.com/@a3coder6748"
         target="_blank"
         rel="noreferrer"
         className="text-primary font-semibold px-1 transition-colors duration-300 hover:text-dark"
