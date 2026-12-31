@@ -1,14 +1,21 @@
-import { Outlet } from "react-router-dom";
+import { Outlet, useNavigation } from "react-router-dom";
 import "./App.css";
 import Footer from "./components/footer/Footer";
 import Header from "./components/Header";
-import Home from "./components/homepage/Home";
+
 
 function App() {
+  const navigation = useNavigation();
   return (
     <>
       <Header />
-      <Outlet />
+      {navigation.state === "loading" ? ( <div className="flex items-center justify-center min-h-[852px]">
+          <span className="text-4xl font-semibold text-primary dark:text-light">
+            Loading...
+          </span>
+        </div>) : 
+        (<Outlet />)
+        }
       <Footer />
     </>
   );

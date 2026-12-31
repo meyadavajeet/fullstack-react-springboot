@@ -25,7 +25,7 @@ const routeDefinitions = createRoutesFromElements(
     <Route path="/contact" element={<Contact />} action={contactAction }/>
     <Route path="/cart" element={<Cart />} />
     <Route path="/login" element={<Login />} />
-    <Route path="/product/:productId" element={<ProductDetails />} />
+    <Route path="/products/:productId" element={<ProductDetails />} />
   </Route>,
 );
 

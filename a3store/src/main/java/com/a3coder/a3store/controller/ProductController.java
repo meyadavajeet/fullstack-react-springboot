@@ -17,7 +17,7 @@ public class ProductController {
     private  final IProductService iProductService;
 
     @GetMapping
-    public List<ProductDto> getProducts(){
+    public List<ProductDto> getProducts() throws InterruptedException{
         return iProductService.getProducts();
     }
 }
